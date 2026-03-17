@@ -1,0 +1,3 @@
+name: OG Modular Risk Framework v4
+entrypoint: runner.py
+runtime: python
